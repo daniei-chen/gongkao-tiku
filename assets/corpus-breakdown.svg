@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="Gongkao Tiku Partition and Year Breakdown">
+  <defs>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="barBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="barTeal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sec-title { font: 700 16px "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; fill: #0F172A; }
+    .sec-sub { font: 400 12px "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; fill: #64748B; }
+    .lbl { font: 600 12.5px "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; fill: #1E293B; }
+    .val { font: 700 12px "Segoe UI", sans-serif; fill: #1E40AF; }
+    .val-sub { font: 400 11px "Segoe UI", "Microsoft YaHei", sans-serif; fill: #64748B; }
+    .yr { font: 700 12px "Segoe UI", sans-serif; fill: #1E293B; }
+    .yr-sub { font: 400 10.5px "Segoe UI", "Microsoft YaHei", sans-serif; fill: #64748B; }
+    .yr-top { font: 700 11.5px "Segoe UI", sans-serif; fill: #0369A1; }
+  </style>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="1198" height="368" rx="16" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- Left Panel: Partition Question Counts -->
+  <rect x="18" y="18" width="574" height="334" rx="14" fill="url(#panelGrad)" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="38" y="48" class="sec-title">六大核心分区题量分布</text>
+  <text x="38" y="68" class="sec-sub">全库共收录 3,860 份文档 / 248,099 道题目（按分区统计）</text>
+
+  <!-- Bars: label x=186(end), bar x=196..476 (max 280px for 90000) -->
+  <!-- 1. 真题全集 89732 => w = 279 -->
+  <text x="186" y="108" text-anchor="end" class="lbl">真题全集 (行/申)</text>
+  <rect x="196" y="92" width="280" height="22" rx="5" fill="#EFF6FF"/>
+  <rect x="196" y="92" width="279" height="22" rx="5" fill="url(#barBlue)"/>
+  <text x="484" y="108" class="val">89,732 <tspan class="val-sub">(1,669份)</tspan></text>
+
+  <!-- 2. 行测题库 82408 => w = 256 -->
+  <text x="186" y="150" text-anchor="end" class="lbl">行测结构化题库</text>
+  <rect x="196" y="134" width="280" height="22" rx="5" fill="#EFF6FF"/>
+  <rect x="196" y="134" width="256" height="22" rx="5" fill="#2563EB"/>
+  <text x="460" y="150" class="val">82,408 <tspan class="val-sub">(724份)</tspan></text>
+
+  <!-- 3. 2020-2027 套卷 30740 => w = 96 -->
+  <text x="186" y="192" text-anchor="end" class="lbl">2020–2027 带图套卷</text>
+  <rect x="196" y="176" width="280" height="22" rx="5" fill="#EFF6FF"/>
+  <rect x="196" y="176" width="96" height="22" rx="5" fill="#0EA5E9"/>
+  <text x="300" y="192" class="val" fill="#0369A1">30,740 <tspan class="val-sub">(263份 · 41,944图)</tspan></text>
+
+  <!-- 4. 事业编职测 20596 => w = 64 -->
+  <text x="186" y="234" text-anchor="end" class="lbl">事业编 · 职测</text>
+  <rect x="196" y="218" width="280" height="22" rx="5" fill="#EFF6FF"/>
+  <rect x="196" y="218" width="64" height="22" rx="5" fill="#10B981"/>
+  <text x="268" y="234" class="val" fill="#047857">20,596 <tspan class="val-sub">(267份)</tspan></text>
+
+  <!-- 5. 事业编公基 16205 => w = 50 -->
+  <text x="186" y="276" text-anchor="end" class="lbl">事业编 · 公基</text>
+  <rect x="196" y="260" width="280" height="22" rx="5" fill="#EFF6FF"/>
+  <rect x="196" y="260" width="50" height="22" rx="5" fill="#059669"/>
+  <text x="254" y="276" class="val" fill="#047857">16,205 <tspan class="val-sub">(506份)</tspan></text>
+
+  <!-- 6. 2025-2026 专项 8418 => w = 26 -->
+  <text x="186" y="318" text-anchor="end" class="lbl">2025–2026 模块专项</text>
+  <rect x="196" y="302" width="280" height="22" rx="5" fill="#EFF6FF"/>
+  <rect x="196" y="302" width="26" height="22" rx="5" fill="#F59E0B"/>
+  <text x="230" y="318" class="val" fill="#B45309">8,418 <tspan class="val-sub">(431份 · 4,595图)</tspan></text>
+
+  <!-- Right Panel: 2020-2027 Complete Sets -->
+  <rect x="608" y="18" width="574" height="334" rx="14" fill="url(#panelGrad)" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="628" y="48" class="sec-title">2020–2027 带图套卷历年覆盖（套数与配图数）</text>
+  <text x="628" y="68" class="sec-sub">原卷与解析分离，共 259 套 / 30,740 题 / 41,944 张本地配图</text>
+
+  <!-- Gridlines: baseline y=296, max height 180px for 55 sets (3.27px per set) -->
+  <g stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="644" y1="116" x2="1158" y2="116"/>
+    <line x1="644" y1="176" x2="1158" y2="176"/>
+    <line x1="644" y1="236" x2="1158" y2="236"/>
+  </g>
+  <line x1="644" y1="296" x2="1158" y2="296" stroke="#94A3B8" stroke-width="1.5"/>
+
+  <!-- 8 years: centers at 676, 740, 804, 868, 932, 996, 1060, 1124 (step 64px), width 32px -->
+  <!-- 2020: 11套, 1343图 -> h=36, y=260 -->
+  <rect x="660" y="260" width="32" height="36" rx="4" fill="url(#barTeal)"/>
+  <text x="676" y="253" text-anchor="middle" class="yr-top">11套</text>
+  <text x="676" y="316" text-anchor="middle" class="yr">2020</text>
+  <text x="676" y="333" text-anchor="middle" class="yr-sub">1,343图</text>
+
+  <!-- 2021: 49套, 8799图 -> h=160, y=136 -->
+  <rect x="724" y="136" width="32" height="160" rx="4" fill="url(#barTeal)"/>
+  <text x="740" y="129" text-anchor="middle" class="yr-top">49套</text>
+  <text x="740" y="316" text-anchor="middle" class="yr">2021</text>
+  <text x="740" y="333" text-anchor="middle" class="yr-sub">8,799图</text>
+
+  <!-- 2022: 38套, 5820图 -> h=124, y=172 -->
+  <rect x="788" y="172" width="32" height="124" rx="4" fill="url(#barTeal)"/>
+  <text x="804" y="165" text-anchor="middle" class="yr-top">38套</text>
+  <text x="804" y="316" text-anchor="middle" class="yr">2022</text>
+  <text x="804" y="333" text-anchor="middle" class="yr-sub">5,820图</text>
+
+  <!-- 2023: 40套, 5372图 -> h=131, y=165 -->
+  <rect x="852" y="165" width="32" height="131" rx="4" fill="url(#barTeal)"/>
+  <text x="868" y="158" text-anchor="middle" class="yr-top">40套</text>
+  <text x="868" y="316" text-anchor="middle" class="yr">2023</text>
+  <text x="868" y="333" text-anchor="middle" class="yr-sub">5,372图</text>
+
+  <!-- 2024: 40套, 6679图 -> h=131, y=165 -->
+  <rect x="916" y="165" width="32" height="131" rx="4" fill="url(#barTeal)"/>
+  <text x="932" y="158" text-anchor="middle" class="yr-top">40套</text>
+  <text x="932" y="316" text-anchor="middle" class="yr">2024</text>
+  <text x="932" y="333" text-anchor="middle" class="yr-sub">6,679图</text>
+
+  <!-- 2025: 39套, 6978图 -> h=128, y=168 -->
+  <rect x="980" y="168" width="32" height="128" rx="4" fill="url(#barTeal)"/>
+  <text x="996" y="161" text-anchor="middle" class="yr-top">39套</text>
+  <text x="996" y="316" text-anchor="middle" class="yr">2025</text>
+  <text x="996" y="333" text-anchor="middle" class="yr-sub">6,978图</text>
+
+  <!-- 2026: 32套, 5302图 -> h=105, y=191 -->
+  <rect x="1044" y="191" width="32" height="105" rx="4" fill="url(#barTeal)"/>
+  <text x="1060" y="184" text-anchor="middle" class="yr-top">32套</text>
+  <text x="1060" y="316" text-anchor="middle" class="yr">2026</text>
+  <text x="1060" y="333" text-anchor="middle" class="yr-sub">5,302图</text>
+
+  <!-- 2027: 10套, 1651图 -> h=33, y=263 -->
+  <rect x="1108" y="263" width="32" height="33" rx="4" fill="#F59E0B"/>
+  <text x="1124" y="256" text-anchor="middle" class="yr-top" fill="#B45309">10套</text>
+  <text x="1124" y="316" text-anchor="middle" class="yr">2027</text>
+  <text x="1124" y="333" text-anchor="middle" class="yr-sub">1,651图</text>
+</svg>

@@ -11,6 +11,8 @@ _work/
 _cache/
 data/
 assets/
+!/assets/
+!/assets/**
 _src/
 
 __pycache__/
