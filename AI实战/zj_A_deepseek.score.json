@@ -1,0 +1,907 @@
+{
+ "paper": "参考答案及解析",
+ "total": 120,
+ "correct": 99,
+ "wrong": 21,
+ "score": 82.5,
+ "detail": [
+  {
+   "n": 1,
+   "truth": "D",
+   "pred": "C",
+   "ok": false,
+   "chapter": "政治理论"
+  },
+  {
+   "n": 2,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "政治理论"
+  },
+  {
+   "n": 3,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "政治理论"
+  },
+  {
+   "n": 4,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "政治理论"
+  },
+  {
+   "n": 5,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "政治理论"
+  },
+  {
+   "n": 6,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "政治理论"
+  },
+  {
+   "n": 7,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "政治理论"
+  },
+  {
+   "n": 8,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "政治理论"
+  },
+  {
+   "n": 9,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "政治理论"
+  },
+  {
+   "n": 10,
+   "truth": "B",
+   "pred": "A",
+   "ok": false,
+   "chapter": "政治理论"
+  },
+  {
+   "n": 11,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "常识判断"
+  },
+  {
+   "n": 12,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "常识判断"
+  },
+  {
+   "n": 13,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "常识判断"
+  },
+  {
+   "n": 14,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "常识判断"
+  },
+  {
+   "n": 15,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "常识判断"
+  },
+  {
+   "n": 16,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "常识判断"
+  },
+  {
+   "n": 17,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "常识判断"
+  },
+  {
+   "n": 18,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "常识判断"
+  },
+  {
+   "n": 19,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "常识判断"
+  },
+  {
+   "n": 20,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "常识判断"
+  },
+  {
+   "n": 21,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 22,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 23,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 24,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 25,
+   "truth": "B",
+   "pred": "D",
+   "ok": false,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 26,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 27,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 28,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 29,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 30,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 31,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 32,
+   "truth": "B",
+   "pred": "C",
+   "ok": false,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 33,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 34,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 35,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 36,
+   "truth": "B",
+   "pred": "C",
+   "ok": false,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 37,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 38,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 39,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 40,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 41,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 42,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 43,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 44,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 45,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "言语理解与表达"
+  },
+  {
+   "n": 46,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 47,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 48,
+   "truth": "C",
+   "pred": "A",
+   "ok": false,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 49,
+   "truth": "B",
+   "pred": "C",
+   "ok": false,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 50,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 51,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 52,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 53,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 54,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 55,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 56,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 57,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 58,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 59,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 60,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 61,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 62,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 63,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 64,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 65,
+   "truth": "A",
+   "pred": "B",
+   "ok": false,
+   "chapter": "数量关系"
+  },
+  {
+   "n": 66,
+   "truth": "C",
+   "pred": "A",
+   "ok": false,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 67,
+   "truth": "D",
+   "pred": "B",
+   "ok": false,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 68,
+   "truth": "A",
+   "pred": "C",
+   "ok": false,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 69,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 70,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 71,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 72,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 73,
+   "truth": "A",
+   "pred": "D",
+   "ok": false,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 74,
+   "truth": "B",
+   "pred": "A",
+   "ok": false,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 75,
+   "truth": "C",
+   "pred": "B",
+   "ok": false,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 76,
+   "truth": "B",
+   "pred": "C",
+   "ok": false,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 77,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 78,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 79,
+   "truth": "B",
+   "pred": "A",
+   "ok": false,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 80,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 81,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 82,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 83,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 84,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 85,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 86,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 87,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 88,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 89,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 90,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 91,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 92,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 93,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 94,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 95,
+   "truth": "A",
+   "pred": "B",
+   "ok": false,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 96,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 97,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 98,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 99,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 100,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 101,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 102,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 103,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 104,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 105,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "判断推理"
+  },
+  {
+   "n": 106,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "资料分析"
+  },
+  {
+   "n": 107,
+   "truth": "D",
+   "pred": "A",
+   "ok": false,
+   "chapter": "资料分析"
+  },
+  {
+   "n": 108,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "资料分析"
+  },
+  {
+   "n": 109,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "资料分析"
+  },
+  {
+   "n": 110,
+   "truth": "C",
+   "pred": "B",
+   "ok": false,
+   "chapter": "资料分析"
+  },
+  {
+   "n": 111,
+   "truth": "C",
+   "pred": "C",
+   "ok": true,
+   "chapter": "资料分析"
+  },
+  {
+   "n": 112,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "资料分析"
+  },
+  {
+   "n": 113,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "资料分析"
+  },
+  {
+   "n": 114,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "资料分析"
+  },
+  {
+   "n": 115,
+   "truth": "A",
+   "pred": "C",
+   "ok": false,
+   "chapter": "资料分析"
+  },
+  {
+   "n": 116,
+   "truth": "B",
+   "pred": "B",
+   "ok": true,
+   "chapter": "资料分析"
+  },
+  {
+   "n": 117,
+   "truth": "A",
+   "pred": "A",
+   "ok": true,
+   "chapter": "资料分析"
+  },
+  {
+   "n": 118,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "资料分析"
+  },
+  {
+   "n": 119,
+   "truth": "D",
+   "pred": "D",
+   "ok": true,
+   "chapter": "资料分析"
+  },
+  {
+   "n": 120,
+   "truth": "C",
+   "pred": "A",
+   "ok": false,
+   "chapter": "资料分析"
+  }
+ ],
+ "by_chapter": {
+  "政治理论": {
+   "total": 10,
+   "correct": 8,
+   "wrong": [
+    1,
+    10
+   ]
+  },
+  "常识判断": {
+   "total": 10,
+   "correct": 10,
+   "wrong": []
+  },
+  "言语理解与表达": {
+   "total": 25,
+   "correct": 22,
+   "wrong": [
+    25,
+    32,
+    36
+   ]
+  },
+  "数量关系": {
+   "total": 20,
+   "correct": 17,
+   "wrong": [
+    48,
+    49,
+    65
+   ]
+  },
+  "判断推理": {
+   "total": 40,
+   "correct": 31,
+   "wrong": [
+    66,
+    67,
+    68,
+    73,
+    74,
+    75,
+    76,
+    79,
+    95
+   ]
+  },
+  "资料分析": {
+   "total": 15,
+   "correct": 11,
+   "wrong": [
+    107,
+    110,
+    115,
+    120
+   ]
+  }
+ }
+}
