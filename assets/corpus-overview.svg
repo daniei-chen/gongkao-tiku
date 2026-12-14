@@ -38,8 +38,8 @@
     <text x="20" y="34" class="kicker" fill="#1D4ED8">QUESTIONS · 题目总规模</text>
     <text x="20" y="84" class="big-val" fill="#1E3A8A">257,539</text>
     <text x="20" y="114" class="sub-val">全科真题与专项体系全覆盖</text>
-    <text x="20" y="138" class="desc">行测 · 申论 · 职测 · 综应 · 公基</text>
-    <text x="20" y="156" class="desc">图推标注 · 政治辨析 · 结构化面试</text>
+    <text x="20" y="138" class="desc">全真模考 · 模块专项 · MOC 考点索引</text>
+    <text x="20" y="156" class="desc">指纹去重 175,552 独立题 · 含面试/辨析</text>
   </g>
 
   <!-- Card 2 -->
@@ -49,8 +49,8 @@
     <text x="20" y="34" class="kicker" fill="#059669">DOCUMENTS · 题库文档数</text>
     <text x="20" y="84" class="big-val" fill="#065F46">8,952</text>
     <text x="20" y="114" class="sub-val">含 49 份国考申论印刷版 PDF</text>
-    <text x="20" y="138" class="desc">整卷模考 / 题型专项 / 五步精讲</text>
-    <text x="20" y="156" class="desc">附离线 HTML · 全仓库 0 外链坏链</text>
+    <text x="20" y="138" class="desc">整卷 / 专项 / 五步精讲 / 速查规范库</text>
+    <text x="20" y="156" class="desc">含 19 份速查规范 · Actions 自动巡检</text>
   </g>
 
   <!-- Card 3 -->
@@ -58,10 +58,10 @@
     <rect width="272" height="172" rx="14" fill="#FFFFFF" stroke="#E0F2FE" stroke-width="1.5"/>
     <path d="M 14 0 H 258 A 14 14 0 0 1 272 14 V 6 H 0 V 14 A 14 14 0 0 1 14 0 Z" fill="url(#skyTop)"/>
     <text x="20" y="34" class="kicker" fill="#0284C7">OFFLINE MEDIA · 本地配图</text>
-    <text x="20" y="84" class="big-val" fill="#075985">51,216</text>
-    <text x="20" y="114" class="sub-val">全库外链已 100% 本地化清零</text>
-    <text x="20" y="138" class="desc">套卷/专项/行测/事编/图推直连即看</text>
-    <text x="20" y="156" class="desc">全集 +19,061 图支持脚本一键补全</text>
+    <text x="20" y="84" class="big-val" fill="#075985">51,267</text>
+    <text x="20" y="114" class="sub-val">含 51 张思维导图 · 外链 100% 清零</text>
+    <text x="20" y="138" class="desc">套卷/专项/行测/事编/图推/导图直连看</text>
+    <text x="20" y="156" class="desc">全集 +19,168 图支持脚本一键补全</text>
   </g>
 
   <!-- Card 4 -->
@@ -70,8 +70,8 @@
     <path d="M 14 0 H 258 A 14 14 0 0 1 272 14 V 6 H 0 V 14 A 14 14 0 0 1 14 0 Z" fill="url(#goldTop)"/>
     <text x="20" y="34" class="kicker" fill="#B45309">TIME SPAN · 二十八年沉淀</text>
     <text x="20" y="84" class="big-val" fill="#92400E">2000–2027</text>
-    <text x="20" y="114" class="sub-val">全阶段纯题库（零AI杂项评测）</text>
-    <text x="20" y="138" class="desc">国省考 · 选调 · 公安 · 事业编三科</text>
-    <text x="20" y="156" class="desc">印刷册 PDF · 政治辨析 · 结构化面试</text>
+    <text x="20" y="114" class="sub-val">纯正题库与备考知识体系</text>
+    <text x="20" y="138" class="desc">口语规范词 · 15 类公文 · 行测速算卡</text>
+    <text x="20" y="156" class="desc">SQLite FTS5 全文检索引擎一键编译</text>
   </g>
 </svg>

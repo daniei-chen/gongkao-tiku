@@ -1,0 +1,29 @@
+name: Repo Quality Audit
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Syntax check maintenance scripts
+        run: |
+          python -X utf8 -m py_compile skill/fenbi-tiku-crawler/scripts/build_unified_index.py
+          python -X utf8 -m py_compile skill/fenbi-tiku-crawler/scripts/audit_repo.py
+          python -X utf8 -m py_compile skill/fenbi-tiku-crawler/scripts/sync_quangji_images.py
+
+      - name: Run full repository link, SVG & formatting audit
+        run: python -X utf8 skill/fenbi-tiku-crawler/scripts/audit_repo.py --ci

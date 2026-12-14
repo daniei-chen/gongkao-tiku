@@ -32,7 +32,7 @@
   <!-- Left Panel -->
   <rect x="18" y="18" width="574" height="404" rx="14" fill="url(#panelGrad)" stroke="#E2E8F0" stroke-width="1.5"/>
   <text x="38" y="46" class="sec-title">全库十二大内容分区题量分布</text>
-  <text x="38" y="65" class="sec-sub">共 8,952 份文档（含 49 份 PDF）/ 257,539 道题目 / 51,216 张仓内图（全离线 70,277 图）</text>
+  <text x="38" y="65" class="sec-sub">共 8,952 份考卷（含 49 份 PDF）/ 257,539 题（175,552 指纹去重独立题）/ 51,267 张仓内图</text>
 
   <!-- 1. 真题全集 89732 => w=250 -->
   <text x="182" y="101" text-anchor="end" class="lbl">真题全集 (行/申/公安)</text>
@@ -148,30 +148,30 @@
 
   <!-- Bottom Highlight Strip -->
   <line x1="628" y1="305" x2="1162" y2="305" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="628" y="328" class="sec-title" font-size="13.5">深度补齐与全库质量验收（8 大 GitHub 上游整合 · 全库 0 坏链）</text>
+  <text x="628" y="328" class="sec-title" font-size="13.5">深度补齐与三支柱升级（MOC 考点索引 · 规范速查库 · CI 巡检）</text>
 
   <g transform="translate(628, 342)">
     <rect width="128" height="62" rx="8" fill="#FFF7ED" stroke="#FED7AA"/>
-    <text x="10" y="22" class="chip-t" fill="#C2410C">国考申论 PDF · 49</text>
-    <text x="10" y="39" class="chip-s">2000–2026 印刷版</text>
-    <text x="10" y="54" class="chip-s">+ 江苏申论 105 精讲</text>
+    <text x="10" y="22" class="chip-t" fill="#C2410C">备考速查规范库</text>
+    <text x="10" y="39" class="chip-s">口语规范词 + 公文范式</text>
+    <text x="10" y="54" class="chip-s">速算公式 + 51 张导图</text>
   </g>
   <g transform="translate(764, 342)">
     <rect width="128" height="62" rx="8" fill="#ECFDF5" stroke="#A7F3D0"/>
-    <text x="10" y="22" class="chip-t" fill="#047857">图推标注 · 354 题</text>
-    <text x="10" y="39" class="chip-s">2018–2024 精选题</text>
-    <text x="10" y="54" class="chip-s">题图标注 + 思路点拨</text>
+    <text x="10" y="22" class="chip-t" fill="#047857">MOC 考点索引</text>
+    <text x="10" y="39" class="chip-s">175,552 独立题去重</text>
+    <text x="10" y="54" class="chip-s">70 细分考点 + FTS5库</text>
   </g>
   <g transform="translate(900, 342)">
     <rect width="128" height="62" rx="8" fill="#F5F3FF" stroke="#DDD6FE"/>
-    <text x="10" y="22" class="chip-t" fill="#6D28D9">全库外链清零</text>
-    <text x="10" y="39" class="chip-s">行测题库 3,639 本地图</text>
-    <text x="10" y="54" class="chip-s">事业编 207 本地图</text>
+    <text x="10" y="22" class="chip-t" fill="#6D28D9">PDF · 图推 · 外链清零</text>
+    <text x="10" y="39" class="chip-s">49份PDF + 图推354标注</text>
+    <text x="10" y="54" class="chip-s">行测/事编 3,846 本地图</text>
   </g>
   <g transform="translate(1036, 342)">
     <rect width="126" height="62" rx="8" fill="#ECFEFF" stroke="#A5F3FC"/>
-    <text x="10" y="22" class="chip-t" fill="#0E7490">真题全集一键同步</text>
-    <text x="10" y="39" class="chip-s">19,061 张原图脚本</text>
-    <text x="10" y="54" class="chip-s">全库本机 0 坏链</text>
+    <text x="10" y="22" class="chip-t" fill="#0E7490">CI 质检 + 原图同步</text>
+    <text x="10" y="39" class="chip-s">19,168 张原图一键同步</text>
+    <text x="10" y="54" class="chip-s">9,240 篇 MD · 0 坏链</text>
   </g>
 </svg>
