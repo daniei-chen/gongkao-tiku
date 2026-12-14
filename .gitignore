@@ -15,5 +15,8 @@ assets/
 !/assets/**
 _src/
 
+# 真题全集海量原图（19,061 张 / 约 894 MB，可通过 sync_quangji_images.py 一键从上游镜像本地化）
+真题全集/**/图片/
+
 __pycache__/
 *.pyc

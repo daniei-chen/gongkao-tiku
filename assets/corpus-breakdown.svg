@@ -27,81 +27,78 @@
     .chip-s { font: 400 10.5px "Segoe UI", "Microsoft YaHei", sans-serif; fill: #475569; }
   </style>
 
-  <!-- Outer Card -->
   <rect x="1" y="1" width="1198" height="438" rx="16" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="2"/>
 
-  <!-- Left Panel: Partition Question Counts -->
+  <!-- Left Panel -->
   <rect x="18" y="18" width="574" height="404" rx="14" fill="url(#panelGrad)" stroke="#E2E8F0" stroke-width="1.5"/>
-  <text x="38" y="46" class="sec-title">全库各核心分区与新增专项题量分布</text>
-  <text x="38" y="65" class="sec-sub">共收录 8,824 份结构化文档 / 257,080 道题目（2000–2027 全科目覆盖）</text>
+  <text x="38" y="46" class="sec-title">全库十二大内容分区题量分布</text>
+  <text x="38" y="65" class="sec-sub">共 8,952 份文档（含 49 份 PDF）/ 257,539 道题目 / 51,216 张仓内图（全离线 70,277 图）</text>
 
-  <!-- Bars: label x=180(end), bar x=190..446 (max 256px for 90000) -->
-  <!-- 1. 真题全集 89732 => w = 255 -->
-  <text x="180" y="101" text-anchor="end" class="lbl">真题全集 (行/申)</text>
-  <rect x="190" y="87" width="256" height="18" rx="4" fill="#EFF6FF"/>
-  <rect x="190" y="87" width="255" height="18" rx="4" fill="url(#barBlue)"/>
-  <text x="453" y="101" class="val">89,732 <tspan class="val-sub">(1,669份)</tspan></text>
+  <!-- 1. 真题全集 89732 => w=250 -->
+  <text x="182" y="101" text-anchor="end" class="lbl">真题全集 (行/申/公安)</text>
+  <rect x="192" y="87" width="252" height="18" rx="4" fill="#EFF6FF"/>
+  <rect x="192" y="87" width="250" height="18" rx="4" fill="url(#barBlue)"/>
+  <text x="450" y="101" class="val">89,732 <tspan class="val-sub">(1,669份)</tspan></text>
 
-  <!-- 2. 行测题库 82408 => w = 234 -->
-  <text x="180" y="133" text-anchor="end" class="lbl">行测结构化题库</text>
-  <rect x="190" y="119" width="256" height="18" rx="4" fill="#EFF6FF"/>
-  <rect x="190" y="119" width="234" height="18" rx="4" fill="#2563EB"/>
-  <text x="432" y="133" class="val">82,408 <tspan class="val-sub">(724份)</tspan></text>
+  <!-- 2. 行测题库 82408 => w=230 -->
+  <text x="182" y="133" text-anchor="end" class="lbl">行测结构化题库</text>
+  <rect x="192" y="119" width="252" height="18" rx="4" fill="#EFF6FF"/>
+  <rect x="192" y="119" width="230" height="18" rx="4" fill="#2563EB"/>
+  <text x="430" y="133" class="val">82,408 <tspan class="val-sub">(724份 · 3,639图)</tspan></text>
 
-  <!-- 3. 2020-2027 套卷 30740 => w = 87 -->
-  <text x="180" y="165" text-anchor="end" class="lbl">2020–2027 带图套卷</text>
-  <rect x="190" y="151" width="256" height="18" rx="4" fill="#EFF6FF"/>
-  <rect x="190" y="151" width="87" height="18" rx="4" fill="#0EA5E9"/>
-  <text x="285" y="165" class="val" fill="#0369A1">30,740 <tspan class="val-sub">(263份 · 41,979图)</tspan></text>
+  <!-- 3. 2020-2027 套卷 30740 => w=86 -->
+  <text x="182" y="165" text-anchor="end" class="lbl">2020–2027 带图套卷</text>
+  <rect x="192" y="151" width="252" height="18" rx="4" fill="#EFF6FF"/>
+  <rect x="192" y="151" width="86" height="18" rx="4" fill="#0EA5E9"/>
+  <text x="286" y="165" class="val" fill="#0369A1">30,740 <tspan class="val-sub">(263份 · 41,979图)</tspan></text>
 
-  <!-- 4. 事业编职测 20596 => w = 59 -->
-  <text x="180" y="197" text-anchor="end" class="lbl">事业编 · 职测</text>
-  <rect x="190" y="183" width="256" height="18" rx="4" fill="#EFF6FF"/>
-  <rect x="190" y="183" width="59" height="18" rx="4" fill="#10B981"/>
-  <text x="257" y="197" class="val" fill="#047857">20,596 <tspan class="val-sub">(267份)</tspan></text>
+  <!-- 4. 事业编职测 20596 => w=57 -->
+  <text x="182" y="197" text-anchor="end" class="lbl">事业编 · 职测</text>
+  <rect x="192" y="183" width="252" height="18" rx="4" fill="#EFF6FF"/>
+  <rect x="192" y="183" width="57" height="18" rx="4" fill="#10B981"/>
+  <text x="257" y="197" class="val" fill="#047857">20,596 <tspan class="val-sub">(267份 · 207图)</tspan></text>
 
-  <!-- 5. 事业编公基 16205 => w = 46 -->
-  <text x="180" y="229" text-anchor="end" class="lbl">事业编 · 公基</text>
-  <rect x="190" y="215" width="256" height="18" rx="4" fill="#EFF6FF"/>
-  <rect x="190" y="215" width="46" height="18" rx="4" fill="#059669"/>
-  <text x="244" y="229" class="val" fill="#047857">16,205 <tspan class="val-sub">(506份)</tspan></text>
+  <!-- 5. 事业编公基 16205 => w=45 -->
+  <text x="182" y="229" text-anchor="end" class="lbl">事业编 · 公基</text>
+  <rect x="192" y="215" width="252" height="18" rx="4" fill="#EFF6FF"/>
+  <rect x="192" y="215" width="45" height="18" rx="4" fill="#059669"/>
+  <text x="245" y="229" class="val" fill="#047857">16,205 <tspan class="val-sub">(506份)</tspan></text>
 
-  <!-- 6. 2025-2026 专项 8418 => w = 24 -->
-  <text x="180" y="261" text-anchor="end" class="lbl">2025–2026 模块专项</text>
-  <rect x="190" y="247" width="256" height="18" rx="4" fill="#EFF6FF"/>
-  <rect x="190" y="247" width="24" height="18" rx="4" fill="#F59E0B"/>
-  <text x="222" y="261" class="val" fill="#B45309">8,418 <tspan class="val-sub">(431份 · 4,595图)</tspan></text>
+  <!-- 6. 2025-2026 专项 8418 => w=23 -->
+  <text x="182" y="261" text-anchor="end" class="lbl">2025–2026 模块专项</text>
+  <rect x="192" y="247" width="252" height="18" rx="4" fill="#EFF6FF"/>
+  <rect x="192" y="247" width="23" height="18" rx="4" fill="#F59E0B"/>
+  <text x="223" y="261" class="val" fill="#B45309">8,418 <tspan class="val-sub">(431份 · 4,595图)</tspan></text>
 
-  <!-- 7. 申论专项题库 3852 => w = 14 -->
-  <text x="180" y="293" text-anchor="end" class="lbl">申论题型专项 (NEW)</text>
-  <rect x="190" y="279" width="256" height="18" rx="4" fill="#FFF7ED"/>
-  <rect x="190" y="279" width="14" height="18" rx="4" fill="#EA580C"/>
-  <text x="212" y="293" class="val" fill="#C2410C">3,852 <tspan class="val-sub">(3,852份 · 4大题型)</tspan></text>
+  <!-- 7. 申论专项 + 国考PDF + 苏申 => w=14 -->
+  <text x="182" y="293" text-anchor="end" class="lbl">申论专项 &amp; 江苏/PDF</text>
+  <rect x="192" y="279" width="252" height="18" rx="4" fill="#FFF7ED"/>
+  <rect x="192" y="279" width="14" height="18" rx="4" fill="#EA580C"/>
+  <text x="214" y="293" class="val" fill="#C2410C">3,957 <tspan class="val-sub">(专项3,852 + 苏105 + 49PDF)</tspan></text>
 
-  <!-- 8. 政治理论专项 2300 => w = 10 -->
-  <text x="180" y="325" text-anchor="end" class="lbl">政治理论辨析 (NEW)</text>
-  <rect x="190" y="311" width="256" height="18" rx="4" fill="#F5F3FF"/>
-  <rect x="190" y="311" width="10" height="18" rx="4" fill="#7C3AED"/>
-  <text x="208" y="325" class="val" fill="#6D28D9">2,300 <tspan class="val-sub">(总表 + 离线刷题HTML)</tspan></text>
+  <!-- 8. 政治理论专项 2300 => w=10 -->
+  <text x="182" y="325" text-anchor="end" class="lbl">政治理论辨析</text>
+  <rect x="192" y="311" width="252" height="18" rx="4" fill="#F5F3FF"/>
+  <rect x="192" y="311" width="10" height="18" rx="4" fill="#7C3AED"/>
+  <text x="210" y="325" class="val" fill="#6D28D9">2,300 <tspan class="val-sub">(体系树 + 离线SRS HTML)</tspan></text>
 
-  <!-- 9. 早年补充 1726 => w = 9 -->
-  <text x="180" y="357" text-anchor="end" class="lbl">2000–2007 早年 (NEW)</text>
-  <rect x="190" y="343" width="256" height="18" rx="4" fill="#ECFEFF"/>
-  <rect x="190" y="343" width="9" height="18" rx="4" fill="#0891B2"/>
-  <text x="207" y="357" class="val" fill="#0E7490">1,726 <tspan class="val-sub">(28份 · 400张JPG)</tspan></text>
+  <!-- 9. 早年补充 1726 => w=9 -->
+  <text x="182" y="357" text-anchor="end" class="lbl">2000–2007 早年真题</text>
+  <rect x="192" y="343" width="252" height="18" rx="4" fill="#ECFEFF"/>
+  <rect x="192" y="343" width="9" height="18" rx="4" fill="#0891B2"/>
+  <text x="209" y="357" class="val" fill="#0E7490">1,726 <tspan class="val-sub">(28份 · 400张JPG)</tspan></text>
 
-  <!-- 10. 事业编综应 + 面试 1103 => w = 7 -->
-  <text x="180" y="389" text-anchor="end" class="lbl">综应 &amp; 结构化面试 (NEW)</text>
-  <rect x="190" y="375" width="256" height="18" rx="4" fill="#FDF2F8"/>
-  <rect x="190" y="375" width="7" height="18" rx="4" fill="#DB2777"/>
-  <text x="205" y="389" class="val" fill="#BE185D">1,103 <tspan class="val-sub">(综应 1,034 + 面试 69)</tspan></text>
+  <!-- 10. 综应 + 图推标注 + 面试 => 1034+354+69=1457 => w=8 -->
+  <text x="182" y="389" text-anchor="end" class="lbl">综应 · 图推 · 面试</text>
+  <rect x="192" y="375" width="252" height="18" rx="4" fill="#FDF2F8"/>
+  <rect x="192" y="375" width="8" height="18" rx="4" fill="#DB2777"/>
+  <text x="208" y="389" class="val" fill="#BE185D">1,457 <tspan class="val-sub">(综应1,034 + 图推354 + 面试69)</tspan></text>
 
-  <!-- Right Panel: Top Yearly Chart + Bottom New Complement Cards -->
+  <!-- Right Panel -->
   <rect x="608" y="18" width="574" height="404" rx="14" fill="url(#panelGrad)" stroke="#E2E8F0" stroke-width="1.5"/>
   <text x="628" y="46" class="sec-title">2020–2027 带图套卷历年覆盖（套数与配图数）</text>
-  <text x="628" y="65" class="sec-sub">原卷与解析分离，共 259 套 / 30,740 题 / 41,979 张本地配图（2027 川卷已全本地化）</text>
+  <text x="628" y="65" class="sec-sub">原卷与解析分离，共 259 套 / 30,740 题 / 41,979 张本地配图（全库 0 外链坏图）</text>
 
-  <!-- Gridlines: baseline y=252, max height 140px for 55 sets -->
   <g stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4">
     <line x1="644" y1="112" x2="1158" y2="112"/>
     <line x1="644" y1="158" x2="1158" y2="158"/>
@@ -109,81 +106,72 @@
   </g>
   <line x1="644" y1="252" x2="1158" y2="252" stroke="#94A3B8" stroke-width="1.5"/>
 
-  <!-- 8 years: centers at 676, 740, 804, 868, 932, 996, 1060, 1124 -->
-  <!-- 2020: 11套, h=28, y=224 -->
   <rect x="660" y="224" width="32" height="28" rx="4" fill="url(#barTeal)"/>
   <text x="676" y="218" text-anchor="middle" class="yr-top">11套</text>
   <text x="676" y="270" text-anchor="middle" class="yr">2020</text>
   <text x="676" y="285" text-anchor="middle" class="yr-sub">1,343图</text>
 
-  <!-- 2021: 49套, h=124, y=128 -->
   <rect x="724" y="128" width="32" height="124" rx="4" fill="url(#barTeal)"/>
   <text x="740" y="122" text-anchor="middle" class="yr-top">49套</text>
   <text x="740" y="270" text-anchor="middle" class="yr">2021</text>
   <text x="740" y="285" text-anchor="middle" class="yr-sub">8,799图</text>
 
-  <!-- 2022: 38套, h=96, y=156 -->
   <rect x="788" y="156" width="32" height="96" rx="4" fill="url(#barTeal)"/>
   <text x="804" y="150" text-anchor="middle" class="yr-top">38套</text>
   <text x="804" y="270" text-anchor="middle" class="yr">2022</text>
   <text x="804" y="285" text-anchor="middle" class="yr-sub">5,820图</text>
 
-  <!-- 2023: 40套, h=102, y=150 -->
   <rect x="852" y="150" width="32" height="102" rx="4" fill="url(#barTeal)"/>
   <text x="868" y="144" text-anchor="middle" class="yr-top">40套</text>
   <text x="868" y="270" text-anchor="middle" class="yr">2023</text>
   <text x="868" y="285" text-anchor="middle" class="yr-sub">5,372图</text>
 
-  <!-- 2024: 40套, h=102, y=150 -->
   <rect x="916" y="150" width="32" height="102" rx="4" fill="url(#barTeal)"/>
   <text x="932" y="144" text-anchor="middle" class="yr-top">40套</text>
   <text x="932" y="270" text-anchor="middle" class="yr">2024</text>
   <text x="932" y="285" text-anchor="middle" class="yr-sub">6,698图</text>
 
-  <!-- 2025: 39套, h=99, y=153 -->
   <rect x="980" y="153" width="32" height="99" rx="4" fill="url(#barTeal)"/>
   <text x="996" y="147" text-anchor="middle" class="yr-top">39套</text>
   <text x="996" y="270" text-anchor="middle" class="yr">2025</text>
   <text x="996" y="285" text-anchor="middle" class="yr-sub">6,978图</text>
 
-  <!-- 2026: 32套, h=81, y=171 -->
   <rect x="1044" y="171" width="32" height="81" rx="4" fill="url(#barTeal)"/>
   <text x="1060" y="165" text-anchor="middle" class="yr-top">32套</text>
   <text x="1060" y="270" text-anchor="middle" class="yr">2026</text>
   <text x="1060" y="285" text-anchor="middle" class="yr-sub">5,302图</text>
 
-  <!-- 2027: 10套, h=26, y=226 -->
   <rect x="1108" y="226" width="32" height="26" rx="4" fill="#F59E0B"/>
   <text x="1124" y="220" text-anchor="middle" class="yr-top" fill="#B45309">10套</text>
   <text x="1124" y="270" text-anchor="middle" class="yr">2027</text>
   <text x="1124" y="285" text-anchor="middle" class="yr-sub">1,667图</text>
 
-  <!-- Bottom Highlight Strip inside Right Panel -->
+  <!-- Bottom Highlight Strip -->
   <line x1="628" y1="305" x2="1162" y2="305" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="628" y="328" class="sec-title" font-size="13.5">GitHub 开源生态补全清单（+4,964 份文档 / +8,981 题 / +418 张图）</text>
+  <text x="628" y="328" class="sec-title" font-size="13.5">深度补齐与全库质量验收（8 大 GitHub 上游整合 · 全库 0 坏链）</text>
 
   <g transform="translate(628, 342)">
     <rect width="128" height="62" rx="8" fill="#FFF7ED" stroke="#FED7AA"/>
-    <text x="10" y="22" class="chip-t" fill="#C2410C">申论专项 · 3,852</text>
-    <text x="10" y="39" class="chip-s">单一/公文/综合/文章</text>
-    <text x="10" y="54" class="chip-s">含材料+答题演示</text>
+    <text x="10" y="22" class="chip-t" fill="#C2410C">国考申论 PDF · 49</text>
+    <text x="10" y="39" class="chip-s">2000–2026 印刷版</text>
+    <text x="10" y="54" class="chip-s">+ 江苏申论 105 精讲</text>
   </g>
   <g transform="translate(764, 342)">
     <rect width="128" height="62" rx="8" fill="#ECFDF5" stroke="#A7F3D0"/>
-    <text x="10" y="22" class="chip-t" fill="#047857">事业编综应 · 1,034</text>
-    <text x="10" y="39" class="chip-s">12 类全主观真题</text>
-    <text x="10" y="54" class="chip-s">齐集职测/综应/公基</text>
+    <text x="10" y="22" class="chip-t" fill="#047857">图推标注 · 354 题</text>
+    <text x="10" y="39" class="chip-s">2018–2024 精选题</text>
+    <text x="10" y="54" class="chip-s">题图标注 + 思路点拨</text>
   </g>
   <g transform="translate(900, 342)">
     <rect width="128" height="62" rx="8" fill="#F5F3FF" stroke="#DDD6FE"/>
-    <text x="10" y="22" class="chip-t" fill="#6D28D9">政治理论 · 2,300</text>
-    <text x="10" y="39" class="chip-s">体系树+十五五专题</text>
-    <text x="10" y="54" class="chip-s">附离线 SRS 刷题页</text>
+    <text x="10" y="22" class="chip-t" fill="#6D28D9">全库外链清零</text>
+    <text x="10" y="39" class="chip-s">行测题库 3,639 本地图</text>
+    <text x="10" y="54" class="chip-s">事业编 207 本地图</text>
   </g>
   <g transform="translate(1036, 342)">
     <rect width="126" height="62" rx="8" fill="#ECFEFF" stroke="#A5F3FC"/>
-    <text x="10" y="22" class="chip-t" fill="#0E7490">早年+面试 · 1,795</text>
-    <text x="10" y="39" class="chip-s">2000–07 国粤鄂 28卷</text>
-    <text x="10" y="54" class="chip-s">结构化面试 5 类 69 题</text>
+    <text x="10" y="22" class="chip-t" fill="#0E7490">真题全集一键同步</text>
+    <text x="10" y="39" class="chip-s">19,061 张原图脚本</text>
+    <text x="10" y="54" class="chip-s">全库本机 0 坏链</text>
   </g>
 </svg>
