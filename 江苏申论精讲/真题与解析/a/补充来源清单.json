@@ -1,0 +1,14 @@
+[
+  {
+    "year": 2026,
+    "category": "A",
+    "format": "user-ocr-recollection",
+    "local_file": "2026/2026江苏省考申论A卷-文字识别整理.md",
+    "source_url": "https://github.com/munifufu/ShenlunStudy_js/blob/main/data/papers/a/2026/2026江苏省考申论A卷-文字识别整理.md",
+    "source_note": "用户提供的2026年A卷回忆版OCR整理，未与原扫描件逐页校对；所附答案与解析非官方。教学推导仅依据这份材料，原稿疑点另列提示。",
+    "sha256": "bfd421cfee9c92b854635f2b42d1b3fa59b526c8a08cca74c902074dcbc40820",
+    "provided_date": "2026-11-28",
+    "questions": 4,
+    "materials": 8
+  }
+]
