@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Gongkao Tiku Corpus Overview 2008-2027">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Gongkao Tiku Corpus Overview 2000-2027">
   <defs>
     <linearGradient id="bgCard" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F8FAFC"/>
@@ -36,21 +36,21 @@
     <rect width="272" height="172" rx="14" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.5"/>
     <path d="M 14 0 H 258 A 14 14 0 0 1 272 14 V 6 H 0 V 14 A 14 14 0 0 1 14 0 Z" fill="url(#navyTop)"/>
     <text x="20" y="34" class="kicker" fill="#1D4ED8">QUESTIONS · 题目总规模</text>
-    <text x="20" y="84" class="big-val" fill="#1E3A8A">248,099</text>
-    <text x="20" y="114" class="sub-val">历年公考与事业编真题</text>
-    <text x="20" y="138" class="desc">行测 · 申论 · 职测 · 公基</text>
-    <text x="20" y="156" class="desc">纯文本 Markdown · 原生检索</text>
+    <text x="20" y="84" class="big-val" fill="#1E3A8A">257,080</text>
+    <text x="20" y="114" class="sub-val">全科真题与专项体系全覆盖</text>
+    <text x="20" y="138" class="desc">行测 · 申论 · 职测 · 综应 · 公基</text>
+    <text x="20" y="156" class="desc">政治理论辨析 · 结构化面试</text>
   </g>
 
   <!-- Card 2 -->
   <g transform="translate(317.3, 24)">
     <rect width="272" height="172" rx="14" fill="#FFFFFF" stroke="#D1FAE5" stroke-width="1.5"/>
     <path d="M 14 0 H 258 A 14 14 0 0 1 272 14 V 6 H 0 V 14 A 14 14 0 0 1 14 0 Z" fill="url(#emTop)"/>
-    <text x="20" y="34" class="kicker" fill="#059669">DOCUMENTS · 试卷文档数</text>
-    <text x="20" y="84" class="big-val" fill="#065F46">3,860</text>
-    <text x="20" y="114" class="sub-val">国考 + 31 省市 + 联考全覆盖</text>
-    <text x="20" y="138" class="desc">整卷直刷 / 模块拆分双轨并行</text>
-    <text x="20" y="156" class="desc">含参考答案、官方解析与要点标签</text>
+    <text x="20" y="34" class="kicker" fill="#059669">DOCUMENTS · 题库文档数</text>
+    <text x="20" y="84" class="big-val" fill="#065F46">8,824</text>
+    <text x="20" y="114" class="sub-val">国考 + 31 省市 + 联考 + 面试</text>
+    <text x="20" y="138" class="desc">整卷模考 / 题型专项双轨并行</text>
+    <text x="20" y="156" class="desc">含参考答案、官方解析与离线 HTML</text>
   </g>
 
   <!-- Card 3 -->
@@ -58,20 +58,20 @@
     <rect width="272" height="172" rx="14" fill="#FFFFFF" stroke="#E0F2FE" stroke-width="1.5"/>
     <path d="M 14 0 H 258 A 14 14 0 0 1 272 14 V 6 H 0 V 14 A 14 14 0 0 1 14 0 Z" fill="url(#skyTop)"/>
     <text x="20" y="34" class="kicker" fill="#0284C7">OFFLINE MEDIA · 本地配图</text>
-    <text x="20" y="84" class="big-val" fill="#075985">46,539</text>
-    <text x="20" y="114" class="sub-val">题目原图 + 解析公式 PNG</text>
-    <text x="20" y="138" class="desc">2020–2027 套卷：41,944 张</text>
-    <text x="20" y="156" class="desc">2025–2026 专项：4,595 张</text>
+    <text x="20" y="84" class="big-val" fill="#075985">46,976</text>
+    <text x="20" y="114" class="sub-val">题目原图 + 公式 PNG + 早年 JPG</text>
+    <text x="20" y="138" class="desc">2020–2027 套卷：41,979 张</text>
+    <text x="20" y="156" class="desc">专项 4,595 · 早年 400 · 预览 2</text>
   </g>
 
   <!-- Card 4 -->
   <g transform="translate(904, 24)">
     <rect width="272" height="172" rx="14" fill="#FFFFFF" stroke="#FEF3C7" stroke-width="1.5"/>
     <path d="M 14 0 H 258 A 14 14 0 0 1 272 14 V 6 H 0 V 14 A 14 14 0 0 1 14 0 Z" fill="url(#goldTop)"/>
-    <text x="20" y="34" class="kicker" fill="#B45309">TIME SPAN · 二十年沉淀</text>
-    <text x="20" y="84" class="big-val" fill="#92400E">2008–2027</text>
-    <text x="20" y="114" class="sub-val">四大分区满足全阶段备考</text>
-    <text x="20" y="138" class="desc">真题全集 · 年度带图套卷</text>
-    <text x="20" y="156" class="desc">六大模块专项 · 职测与公基</text>
+    <text x="20" y="34" class="kicker" fill="#B45309">TIME SPAN · 二十八年沉淀</text>
+    <text x="20" y="84" class="big-val" fill="#92400E">2000–2027</text>
+    <text x="20" y="114" class="sub-val">八大分区覆盖笔试与面试全流程</text>
+    <text x="20" y="138" class="desc">年度套卷 · 早年补齐 · 全集/行测</text>
+    <text x="20" y="156" class="desc">事业编全三科 · 申论/政治/面试</text>
   </g>
 </svg>
