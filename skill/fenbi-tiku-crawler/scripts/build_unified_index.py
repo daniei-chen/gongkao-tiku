@@ -71,7 +71,7 @@ def infer_year_region(name: str, rel_path: str) -> tuple[str, str]:
     for reg in [
         "国考", "北京", "天津", "上海", "重庆", "河北", "山西", "辽宁", "吉林", "黑龙江",
         "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东",
-        "广西", "海南", "四川", "贵州", "云南", "西藏", "陕西", "甘肃", "青海", "宁夏",
+        "广西", "海南", "四川", "贵州", "云南", "西藏", "陕西", "甘肃", "青海", "宁夏", "内蒙古",
         "新疆兵团", "新疆", "深圳", "广州", "公安", "政法干警", "选调", "联考",
     ]:
         if reg in name or reg in rel_path:
@@ -152,13 +152,25 @@ def parse_bold_numbered_file(path: Path, rel_path: str, partition: str, default_
     if "## 试题与解析" in text:
         target = text.split("## 试题与解析", 1)[1]
 
-    parts = re.split(r"(?m)^\*\*(\d+)\.\*\*\s*", target)
-    if len(parts) < 3:
-        parts = re.split(r"(?m)^\*\*(\d+)\.\s*", target)
+    # Split while capturing optional ## 模块 headings so 套卷 retains exact six-module names
+    tokens = re.split(r"(?m)^##\s+([^\n]+)\n|^\*\*(\d+)\.\*\*\s*", target)
+    if len(tokens) < 4:
+        tokens = re.split(r"(?m)^##\s+([^\n]+)\n|^\*\*(\d+)\.\s*", target)
+
     records: list[QuestionRecord] = []
-    for i in range(1, len(parts), 2):
-        qnum = parts[i].strip()
-        body = parts[i + 1]
+    cur_mod = default_module
+    for i in range(1, len(tokens), 3):
+        heading = tokens[i]
+        qnum = tokens[i + 1]
+        body = tokens[i + 2] if i + 2 < len(tokens) else ""
+        if heading is not None:
+            h = heading.strip()
+            if any(k in h for k in ["政治理论", "常识判断", "言语理解", "数量关系", "判断推理", "资料分析"]):
+                cur_mod = h
+            continue
+        if qnum is None:
+            continue
+        qnum = qnum.strip()
         has_img = bool(re.search(r"!\[|<img\b", body, re.I))
         opt_lines = re.findall(r"(?m)^\s*-\s*\*\*[A-D]\.?\*\*\s*(.+)$", body)
         stem_block = re.split(r"(?m)^\s*-\s*\*\*A\.?\*\*", body, maxsplit=1)[0]
@@ -171,7 +183,7 @@ def parse_bold_numbered_file(path: Path, rel_path: str, partition: str, default_
                 paper=paper,
                 year=year,
                 region=region,
-                module=default_module,
+                module=cur_mod,
                 qnum=qnum,
                 qid="",
                 keypoint="",
@@ -368,7 +380,12 @@ def collect_all_questions(repo_root: Path) -> list[QuestionRecord]:
                 )
             )
         else:
-            mod = "职测" if "/职测/" in rel else "公基"
+            if "/职测/" in rel:
+                mod = "职测"
+            elif re.search(r"行测|行政职业能力", f.name):
+                mod = "行测（公基混编归档）"
+            else:
+                mod = "公基"
             records.extend(parse_bold_numbered_file(f, rel, "事业编", mod))
 
     # 6. 2000-2007-早年真题补充
@@ -477,6 +494,23 @@ def collect_all_questions(repo_root: Path) -> list[QuestionRecord]:
                 )
             )
 
+    return propagate_keypoints(records)
+
+
+def propagate_keypoints(records: list[QuestionRecord]) -> list[QuestionRecord]:
+    """跨指纹反向回填：用高置信专项库（专项题库/图推/早年）的模块与考点标签补全套卷、行测题库与真题全集中的同指纹题目。"""
+    priority_parts = {"2025-2026-专项题库", "图形推理专项", "2000-2007-早年真题补充", "政治理论专项"}
+    fp_tags: dict[str, tuple[str, str]] = {}
+    for r in records:
+        if r.partition in priority_parts and r.keypoint and r.keypoint != "未分类":
+            if r.fp not in fp_tags:
+                fp_tags[r.fp] = (r.module, r.keypoint)
+    for r in records:
+        if not r.keypoint and r.fp in fp_tags:
+            mod, kp = fp_tags[r.fp]
+            r.keypoint = kp
+            if r.module in {"行测", ""}:
+                r.module = mod
     return records
 
 
@@ -504,7 +538,8 @@ def generate_moc(repo_root: Path, records: list[QuestionRecord]) -> None:
             dup_clusters.append((len(distinct_files), fp, grp))
     dup_clusters.sort(key=lambda x: -x[0])
 
-    # Build 考点索引/行测六模块/*.md (from records that have non-empty keypoint & module in 6 modules)
+    # Build 考点索引/行测六模块/*.md (以高置信标注源为主，避免多源同卷刷屏重复)
+    primary_kp_parts = {"2025-2026-专项题库", "图形推理专项", "2000-2007-早年真题补充"}
     six_modules = [
         ("01-政治理论", "政治理论"),
         ("02-常识判断", "常识判断"),
@@ -517,7 +552,7 @@ def generate_moc(repo_root: Path, records: list[QuestionRecord]) -> None:
     for fn_prefix, match_kw in six_modules:
         by_kp: dict[str, list[QuestionRecord]] = defaultdict(list)
         for r in records:
-            if not r.keypoint:
+            if not r.keypoint or r.partition not in primary_kp_parts:
                 continue
             if match_kw in r.module:
                 by_kp[r.keypoint].append(r)
@@ -595,18 +630,94 @@ def generate_moc(repo_root: Path, records: list[QuestionRecord]) -> None:
         subj_lines.append(f"| `{part}/` | **{kp}** | {cnt} 题 | [{kp}]({url_rel(sub_path)}) |")
     (moc_dir / "主观题与面试分类索引.md").write_text("\n".join(subj_lines).rstrip() + "\n", encoding="utf-8")
 
+    # Write 考点索引/分省真题导航.md
+    reg_stats: dict[str, dict[str, object]] = defaultdict(lambda: {"recs": 0, "fps": set(), "years": set(), "taojuan": []})
+    for r in records:
+        st = reg_stats[r.region]
+        st["recs"] += 1
+        st["fps"].add(r.fp)
+        if re.fullmatch(r"20\d\d", str(r.year)):
+            st["years"].add(r.year)
+        if r.partition.endswith("真题套卷"):
+            st["taojuan"].append((r.year, r.rel_path))
+
+    analysis_dir = moc_dir / "分省考情分析"
+    analysis_links = []
+    if analysis_dir.exists():
+        for af in sorted(analysis_dir.glob("*.md")):
+            if af.name == "README.md":
+                continue
+            analysis_links.append((af.stem, af.relative_to(moc_dir).as_posix()))
+
+    prov_order = [
+        "国考", "安徽", "浙江", "江苏", "广东", "北京", "上海", "天津", "重庆",
+        "山东", "河南", "河北", "湖北", "湖南", "四川", "江西", "福建", "山西",
+        "辽宁", "吉林", "黑龙江", "陕西", "云南", "贵州", "广西", "海南",
+        "内蒙古", "甘肃", "青海", "宁夏", "新疆", "新疆兵团", "西藏", "深圳", "广州",
+        "选调", "公安", "联考", "全国", "联考/省考", "其他",
+    ]
+    seen_regs = [r for r in prov_order if r in reg_stats] + [r for r in sorted(reg_stats) if r not in prov_order]
+
+    prov_lines = [
+        "# 全国各考区（国考 + 31 省区市）历年真题导航总表",
+        "",
+        "> 自动汇总 `2020–2027 真题套卷/`、`真题全集/`、`行测题库/`、`2025–2026 专项题库/` 及 `事业编/` 的全部考区分布，方便按报考省份一站式直达历年真题。",
+        "",
+    ]
+    if analysis_links:
+        prov_lines.extend(["## 重点考区深度命题规律分析", ""])
+        for stem, rel_a in analysis_links:
+            prov_lines.append(f"- 📊 [**{stem}**](./{url_rel(rel_a)})")
+        prov_lines.append("")
+
+    prov_lines.extend([
+        "## 各考区真题汇总与目录直达",
+        "",
+        "| 考区 | 去重独立题数 | 跨源总记录 | 覆盖年份区间 | 全集/专项直达 | 最新带图套卷入口 |",
+        "| :--- | :---: | :---: | :---: | :--- | :--- |",
+    ])
+    for reg in seen_regs:
+        st = reg_stats[reg]
+        yrs = sorted(st["years"])
+        yr_span = f"{yrs[0]}–{yrs[-1]}" if yrs else "专项/混合"
+        if reg == "国考":
+            gk_dir = repo_root / "真题全集" / "国考"
+            qj_link = "[`真题全集/国考/`](../真题全集/国考/README.md)" if (gk_dir / "README.md").exists() else "[`真题全集/国考/`](../真题全集/国考/)"
+        elif (repo_root / "真题全集" / "省考" / reg).exists():
+            sd = repo_root / "真题全集" / "省考" / reg
+            qj_link = f"[`真题全集/省考/{reg}/`](../真题全集/省考/{url_rel(reg)}/README.md)" if (sd / "README.md").exists() else f"[`真题全集/省考/{reg}/`](../真题全集/省考/{url_rel(reg)}/)"
+        elif (repo_root / "真题全集" / "专项" / reg).exists():
+            sd = repo_root / "真题全集" / "专项" / reg
+            qj_link = f"[`真题全集/专项/{reg}/`](../真题全集/专项/{url_rel(reg)}/README.md)" if (sd / "README.md").exists() else f"[`真题全集/专项/{reg}/`](../真题全集/专项/{url_rel(reg)}/)"
+        else:
+            qj_link = "见 `行测题库/` · `事业编/`"
+
+        tj_list = sorted(set(st["taojuan"]), key=lambda x: x[0], reverse=True)
+        if tj_list:
+            latest_yr, latest_rel = tj_list[0]
+            safe_rel = url_rel(latest_rel).replace("(", "%28").replace(")", "%29")
+            folder_label = Path(latest_rel).parent.name
+            tj_link = f"[{latest_yr} · {folder_label}](../{safe_rel}) 等 {len(tj_list)} 卷"
+        else:
+            tj_link = "—"
+        prov_lines.append(
+            f"| **{reg}** | {len(st['fps']):,} 题 | {st['recs']:,} 条 | {yr_span} | {qj_link} | {tj_link} |"
+        )
+    (moc_dir / "分省真题导航.md").write_text("\n".join(prov_lines).rstrip() + "\n", encoding="utf-8")
+
     # Write 考点索引/README.md
     part_table = []
     for p_name, recs in sorted(part_rows.items(), key=lambda x: -len(x[1])):
         uniq_cnt = len({r.fp for r in recs})
-        part_table.append(f"| `{p_name}/` | {len(recs):,} 条 | {uniq_cnt:,} 组 |")
+        kp_cnt = sum(1 for r in recs if r.keypoint)
+        part_table.append(f"| `{p_name}/` | {len(recs):,} 条 | {uniq_cnt:,} 组 | {kp_cnt:,} 条 |")
 
     moc_table = [f"| [{fn}](./行测六模块/{fn}.md) | {kps} 个细分考点 | {qcnt:,} 题 |" for fn, kps, qcnt in mod_summaries]
 
     readme = [
         "# 全库统一考点索引（MOC）与去重统计中心",
         "",
-        f"> 由 [`build_unified_index.py`](../skill/fenbi-tiku-crawler/scripts/build_unified_index.py) 自动扫描全库生成：共索引 **{len(records):,}** 条可检索试题记录，跨卷指纹去重后涵盖 **{len(fp_to_recs):,}** 道独立题目。",
+        f"> 由 [`build_unified_index.py`](../skill/fenbi-tiku-crawler/scripts/build_unified_index.py) 自动扫描全库生成：共索引 **{len(records):,}** 条可检索试题记录，跨卷指纹去重后涵盖 **{len(fp_to_recs):,}** 道独立题目（含跨指纹回填考点后共 **{sum(1 for r in records if r.keypoint):,}** 条带考点标签记录）。",
         "",
         "## 一、行测六大模块细分考点反查（MOC）",
         "",
@@ -614,15 +725,17 @@ def generate_moc(repo_root: Path, records: list[QuestionRecord]) -> None:
         "| :--- | :---: | :---: |",
         *moc_table,
         "",
-        "## 二、专项汇总与跨卷去重报告",
+        "## 二、分省考情导航、跨卷去重与主观题汇总",
         "",
+        "- [**全国 32 考区分省真题导航总表**](./分省真题导航.md)（按国考及各省区市一站式直达历年全集、带图套卷与解析）",
+        *(f"- [**{stem}**](./{url_rel(rel_a)})" for stem, rel_a in analysis_links),
         "- [**跨卷重题与多省联考分析**](./跨卷重题与联考分析.md)（按指纹合并统计跨源/多省联考复用真题）",
         "- [**申论 · 综应 · 结构化面试分类索引**](./主观题与面试分类索引.md)",
         "",
         "## 三、各分区已解析试题与独立指纹分布",
         "",
-        "| 分区 | 解析题条数 | 区内去重指纹数 |",
-        "| :--- | :---: | :---: |",
+        "| 分区 | 解析题条数 | 区内去重指纹数 | 已带考点标签 |",
+        "| :--- | :---: | :---: | :---: |",
         *part_table,
         "",
         "## 四、本地一键构建 SQLite + FTS5 全文检索引擎",
