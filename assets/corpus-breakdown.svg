@@ -172,6 +172,6 @@
     <rect width="126" height="62" rx="8" fill="#ECFEFF" stroke="#A5F3FC"/>
     <text x="10" y="22" class="chip-t" fill="#0E7490">CI 质检 + 原图同步</text>
     <text x="10" y="39" class="chip-s">19,168 张原图一键同步</text>
-    <text x="10" y="54" class="chip-s">9,242 篇 MD · 0 坏链</text>
+    <text x="10" y="54" class="chip-s">9,241 篇 MD · 0 坏链</text>
   </g>
 </svg>
